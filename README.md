@@ -47,3 +47,33 @@ bash scripts/minikube-up.sh      # minikube, Gateway, Prometheus, Grafana, Argo 
 ```
 Before using `deploy/` and `infra/`, replace the `OWNER` placeholder with your GitHub user
 (`bash scripts/set-owner.sh <github-user>`).
+
+## Lab 6 implementation and results
+
+### Deployment
+- Implemented the local deployment path (Option B) using Docker Compose, Ollama and the LLM gateway.
+- The gateway exposes health and metrics endpoints on port 8001.
+- The local model used for the agent is `qwen2.5:0.5b`, selected to fit the available CPU and memory resources.
+- The churn prediction tool connects the RAG agent to the local ML API.
+
+### Evaluation
+- Implemented a bilingual golden set with 27 questions, including 6 Arabic questions.
+- Exact-match evaluation: 27/27 passed (100%).
+- The LLM-as-judge evaluation scored 66.7%, below the configured 70% quality threshold.
+- The judge result is reported transparently; the exact-match result does not replace the semantic judge gate.
+- The evaluation command supports both full evaluation and exact-match-only runs.
+
+### Testing and observability
+- Automated test suite: 26 tests passed.
+- CI build, tests, container smoke test, security scan and image publishing completed successfully.
+- MLflow traces capture agent, retrieval, tool and LLM completion activity, including token usage.
+- The gateway exposes token and latency metrics for Prometheus and Grafana.
+
+### Cost and limitations
+- This implementation uses local CPU inference and does not require Azure resources.
+- Benchmark results and estimated cost per million tokens are documented in `COST.md`.
+- The smaller local model is a hardware trade-off: it keeps inference practical on a limited-memory machine, but its LLM-judge reliability is limited.
+- The judge score remains below the target threshold and is a known limitation, not a passing quality-gate result.
+
+### Reflection
+The main engineering trade-off was balancing model quality against local hardware limits. The 3B model was too slow for practical repeated evaluation on the available machine, so the agent uses the smaller 0.5B model. Exact-match and automated tests passed, while the semantic judge exposed a remaining quality gap. A stronger judge model or a machine with more compute would be the next improvement.

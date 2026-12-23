@@ -34,12 +34,13 @@ calculator before you quote a number: prices and free grants change.
 Fill this table from `python -m llm.benchmark` (laptop, your model on CPU or GPU) and the cloud-size run
 (the `llm-deploy` workflow summary on Azure, or the benchmark against port 8003 on your laptop).
 
-| Where | Concurrency | Total tokens/s | Cost while running | $ per 1M tokens |
-|---|---|---|---|---|
-| Laptop, Qwen 2.5 0.5B, CPU | 1 | 34.2 | electricity only | about $0 |
-| Laptop, Qwen 2.5 0.5B, CPU | 4 | 28.4 | electricity only | about $0 |
-| Cloud estimate, 2 vCPU / 4 GiB | 4 | 28.4 (laptop proxy) | about $0.216/hour | about $2.11 (estimated, not cloud-measured) |
-| Hosted API (for comparison) | n/a | n/a | per token | from the provider's price page |
+| Where | Concurrency | Total tokens/s | Cost assumption | Estimated $ per 1M tokens |
+|---|---:|---:|---|---:|
+| Laptop, Qwen 2.5 0.5B, CPU | 1 | 36.9 | $0.216/hour (benchmark cost flag) | $1.63 |
+| Laptop, Qwen 2.5 0.5B, CPU | 4 | 50.3 | $0.216/hour (benchmark cost flag) | $1.19 |
 
+These are local CPU benchmark results using `--cost-per-hour 0.216`.
+The hourly rate is an illustrative cost assumption, not an actual Azure measurement.
+Local electricity cost is not included.
 Scale to zero means the cloud LLM costs nothing while idle, but the first request after idle waits
 for a cold start (minutes for a large image): that trade-off belongs in your reflection.
