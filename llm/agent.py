@@ -137,7 +137,11 @@ def answer(question: str, client=None, model: str | None = None) -> dict:
 
     for _ in range(3):  # at most three rounds: the model may call the tool once, then answers
         reply = client.chat.completions.create(
-            model=model, messages=messages, tools=TOOLS if asks_for_churn_prediction(question) else [], temperature=0, max_tokens=100,
+            model=model,
+            messages=messages,
+            tools=TOOLS if asks_for_churn_prediction(question) else [],
+            temperature=0,
+            max_tokens=100,
             extra_body=settings.NO_THINKING,
         )
         usage = getattr(reply, "usage", None)
