@@ -11,5 +11,5 @@ resources:
   - servicemonitor.yaml
 images:
   - name: churn-api
-    newName: ghcr.io/OWNER/ai381-churn-starter
-    newTag: latest-sha
+    newName: ghcr.io/alabaas-ot/ai381-lab6
+    newTag: acf8af4
