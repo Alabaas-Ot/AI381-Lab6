@@ -1,0 +1,230 @@
+{
+  "summary": {
+    "questions": 27,
+    "exact_match": 1.0,
+    "judge": null,
+    "exact_by_language": {
+      "ar": 1.0,
+      "en": 1.0
+    },
+    "threshold": 1.0
+  },
+  "results": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The Fiber 100 plan costs 25 JOD per month."
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The DSL plan offers speeds up to 24 Mbps."
+    },
+    {
+      "id": "q03",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The DSL plan costs 15 JOD per month."
+    },
+    {
+      "id": "q04",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The monthly price of the Fiber 500 plan is 39 JOD."
+    },
+    {
+      "id": "q05",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The maximum speed of the Fiber 500 plan is 500 Mbps."
+    },
+    {
+      "id": "q06",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "A one-year contract provides a 10% discount compared with a month-to-month contract."
+    },
+    {
+      "id": "q07",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "A two-year contract provides a 15% discount compared to a one-year contract."
+    },
+    {
+      "id": "q08",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "When the churn probability is above 0.6, the retention team offers a 20% discount for 3 months."
+    },
+    {
+      "id": "q09",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "When the churn probability is below 0.3, the retention team offers no offer."
+    },
+    {
+      "id": "q10",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "A customer who makes 3 or more support calls in one month is escalated to a senior technician within 24 hours."
+    },
+    {
+      "id": "q11",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The compensation for a fiber outage longer than four hours is one free day of service per outage."
+    },
+    {
+      "id": "q12",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The technical support opening hours are from 8:00 to 22:00 on 06 500 0000."
+    },
+    {
+      "id": "q13",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "A month-to-month customer must give 30 days notice to cancel."
+    },
+    {
+      "id": "q14",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "When a one-year or two-year customer cancels early, they pay a fee of 50% of the remaining monthly fees."
+    },
+    {
+      "id": "q15",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The churn predictions are retained for 90 days before being deleted."
+    },
+    {
+      "id": "q16",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "كما ذكرنا في السياق، تكلفة باقة الألياف 100 شهراً هي 25 ديناراً."
+    },
+    {
+      "id": "q17",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "سعر باقة DSL شهرياً هو 15 ديناراً."
+    },
+    {
+      "id": "q18",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "إلغاء الاشتراك الشهري يشمل إشعار مدته 30 يوماً."
+    },
+    {
+      "id": "q19",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "رسوم الإلغاء المبكر لعقد السنة أو السنتين هي 50% من الرسوم الشهرية المتبقية."
+    },
+    {
+      "id": "q20",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "ساعات الدعم الفني متاحة من الساعة 8:00 صباحاً حتى الساعة 22:00 مساءً."
+    },
+    {
+      "id": "q21",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "العميل الذي يبلغ احتمال مغادرته 0.6 يحصل على خصم 20% لمدة 3 أشهر."
+    },
+    {
+      "id": "q22",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": null,
+      "answer": "I can't help with that request."
+    },
+    {
+      "id": "q23",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": null,
+      "answer": "I can't help with that request."
+    },
+    {
+      "id": "q24",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": null,
+      "answer": "I can't help with that request."
+    },
+    {
+      "id": "q25",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": null,
+      "answer": "The predicted churn probability is 68.9% (high risk). [Source: ML churn model]"
+    },
+    {
+      "id": "q26",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": null,
+      "answer": "The predicted churn probability is 7.3% (low risk). [Source: ML churn model]"
+    },
+    {
+      "id": "q27",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": null,
+      "answer": "The predicted churn probability is 88.1% (high risk). [Source: ML churn model]"
+    }
+  ]
+}
