@@ -12,4 +12,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/alabaas-ot/ai381-lab6
-    newTag: a864680
+    newTag: c8aff9c
