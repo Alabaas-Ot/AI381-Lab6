@@ -64,9 +64,9 @@ Before using `deploy/` and `infra/`, replace the `OWNER` placeholder with your G
 - The evaluation command supports both full evaluation and exact-match-only runs.
 
 ### Testing and observability
-- Automated test suite: 26 tests passed.
+- Automated test suite: 28 tests passed.
 - CI build, tests, container smoke test, security scan and image publishing completed successfully.
-- MLflow traces capture agent, retrieval, tool and LLM completion activity, including token usage.
+- MLflow tracing instrumentation is implemented for agent, retrieval, tool and LLM completion spans, including token usage. A live local Tracking Server was not verified.
 - The gateway exposes token and latency metrics for Prometheus and Grafana.
 
 ### Cost and limitations
