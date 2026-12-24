@@ -1,0 +1,33 @@
+services:
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    container_name: lab6-prometheus
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus-local.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus-local-data:/prometheus
+
+  grafana:
+    image: grafana/grafana:11.4.0
+    container_name: lab6-grafana
+    restart: unless-stopped
+    depends_on:
+      - prometheus
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ai381local
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana-local-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./llm-dashboard.json:/var/lib/grafana/dashboards/llm-dashboard.json:ro
+
+volumes:
+  prometheus-local-data:
+  grafana-local-data:

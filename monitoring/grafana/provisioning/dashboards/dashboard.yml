@@ -1,0 +1,9 @@
+apiVersion: 1
+providers:
+  - name: AI381 LLM
+    orgId: 1
+    folder: AI381
+    type: file
+    disableDeletion: true
+    options:
+      path: /var/lib/grafana/dashboards
